@@ -1,5 +1,5 @@
-# Sytora
-Sytora is a multilingual symptom-disease classification app. Translation is managed through the UMLS coding standard. A multinomial Naive Bayes classifier is trained on a handpicked dataset, which is freely available under CC4.0. 
+# SympAI
+SympAI is a multilingual symptom-disease classification app. Translation is managed through the UMLS coding standard. A multinomial Naive Bayes classifier is trained on a handpicked dataset, which is freely available under CC4.0. 
 
 To get started:
 - Clone this repo
@@ -8,10 +8,6 @@ To get started:
 - Get a UMLS license to download UMLS lexica & generate DB (umls.sh)
 - Run and check [ http://localhost:5001]( http://localhost:5001)
 - Done! :tada:
-
-![search](https://raw.githubusercontent.com/leanderme/sytora/master/screenshots/search.png)
-
-Check out [sytora.com](sytora.com) for a demo.
 
 
 ### Motivation
@@ -58,7 +54,7 @@ pip install Flask-Limiter flask-expects-json
 pip install more-itertools requests configparser
 sudo apt-get install nginx supervisor
 
-git clone https://github.com/leanderme/sytora
+git clone https://github.com/balanagasri/SympAI
 cd sytora/flaskapp && npm i
 
 vi /etc/supervisor/conf.d/sytora.conf
@@ -74,7 +70,7 @@ sudo service nginx restart
 sytora.conf:
 ```
 [program:sytora]
-directory=/root/sytora/flaskapp
+directory=/root/sympai/flaskapp
 command=gunicorn app:app -b 0.0.0.0:5001
 autostart=true
 autorestart=true
