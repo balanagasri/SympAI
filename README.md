@@ -91,7 +91,7 @@ server {
 ```
 
 don't forget to transfer the umls.db, e.g. 
-`scp ./umls.db root@address:/root/sytora/flaskapp/umls/database`
+`scp ./umls.db root@address:/root/sympai/flaskapp/umls/database`
 
 
 
